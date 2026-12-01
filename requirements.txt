@@ -1,6 +1,8 @@
 # Langchain core
 langchain
 langchain-core
+langchain-community
+ddgs
 
 #OpenAI Integration
 langchain-openai

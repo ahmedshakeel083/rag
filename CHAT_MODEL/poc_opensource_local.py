@@ -17,3 +17,4 @@ model = ChatHuggingFace(llm=llm)
 result = model.invoke("What is the scope of solar energy and wind turbines in the next 10 years? and Which one is better for India and why?")
 
 print(result.content)
+
